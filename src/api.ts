@@ -6,7 +6,7 @@ export interface Schedule {
   id: string; item_id: string; name: string; times: string[]; days: number[]; timezone: string; enabled: boolean;
   min_weight_decrease_g: number | null; next_due_at: string | null;
 }
-export type ScheduleInput = Omit<Schedule, 'id' | 'next_due_at' | 'enabled'> & { enabled?: boolean };
+export type ScheduleInput = Omit<Schedule, 'id' | 'item_id' | 'next_due_at' | 'enabled'> & { enabled?: boolean };
 
 export class ApiError extends Error { constructor(public status: number, message: string) { super(message); } }
 
