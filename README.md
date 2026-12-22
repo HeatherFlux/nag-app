@@ -10,7 +10,12 @@ Deliberately bare-bones Expo / React Native app (iOS + Android, one codebase). I
 
 Nothing else. History, dashboards, settings etc. are intentionally absent.
 
-> **License: to be decided by the owner.** No license has been chosen yet.
+## License
+
+- **Code** (source, firmware, scripts, config) is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+- **Documentation and design files** (READMEs, ARCHITECTURE.md, SUMMARY.md, DECISIONS.md, diagrams, hardware/3D-printable designs) are licensed under [CC BY-NC-SA 4.0](LICENSE-docs).
+
+You may use, study, remix and share this for non-commercial purposes. Commercial use is not permitted: you may not sell it or build a commercial product from it. To ask about anything else, contact the repository owner.
 
 > **Untested on devices.** Logic (`src/protocol.ts`) has unit tests and the code type-checks, but the app has not been run on
 > a phone or simulator in this environment, and BLE provisioning has not been exercised against real hardware.
