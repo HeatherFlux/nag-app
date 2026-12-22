@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "NAG",
+    "slug": "nag-app",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "nag",
+    "ios": {
+      "bundleIdentifier": "com.example.nag",
+      "infoPlist": {
+        "NSBluetoothAlwaysUsageDescription": "NAG uses Bluetooth once to hand your Wi-Fi details to a new puck.",
+        "UIBackgroundModes": ["remote-notification"]
+      }
+    },
+    "android": {
+      "package": "com.example.nag",
+      "permissions": ["BLUETOOTH_SCAN", "BLUETOOTH_CONNECT", "ACCESS_FINE_LOCATION", "POST_NOTIFICATIONS"]
+    },
+    "plugins": [
+      "expo-secure-store",
+      ["expo-notifications", {}],
+      ["react-native-ble-plx", { "isBackgroundEnabled": false, "modes": [], "bluetoothAlwaysPermission": "NAG uses Bluetooth once to hand your Wi-Fi details to a new puck." }]
+    ],
+    "extra": { "eas": { "projectId": "SET-ME-AFTER-eas-init" } }
+  }
+}
